@@ -7,4 +7,4 @@
 * Find the name of the box you are working on and click 'Properties'
 * Under ‘General’, scroll to Network settings and update the SSID and password and click 'Save'.
 * Keep the box plugged into ethernet for about 10 min to ensure it has refreshed and the wireless setting have been downloaded. 
-* You can now disconnect the box from the ethernet connecting and continue with the installation. 
+* You can now disconnect the box from the ethernet connection and continue with the installation. 
