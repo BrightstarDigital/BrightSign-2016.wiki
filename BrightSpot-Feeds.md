@@ -42,7 +42,7 @@ Ensure that images are saved using Photoshop/Illustrator’s “Save for Web” 
 * JPEG Preset “High”
 * Quality: 60
 
-### BrightSpot Slider Previews
+## BrightSpot Slider Previews
 
 The slider outputs can be viewed here: 
 
